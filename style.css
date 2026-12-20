@@ -1,0 +1,109 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #172033;
+  background: #f5f7fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+.page {
+  width: min(100% - 2rem, 760px);
+  margin: 0 auto;
+  padding: 4rem 0;
+}
+
+.page-header {
+  margin-bottom: 2.5rem;
+}
+
+.eyebrow {
+  margin: 0 0 0.5rem;
+  color: #53627a;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  margin-bottom: 0.75rem;
+  font-size: clamp(2rem, 6vw, 3rem);
+  letter-spacing: -0.04em;
+}
+
+h2 {
+  margin-bottom: 1rem;
+  font-size: 1.15rem;
+}
+
+.intro,
+.list-status {
+  color: #53627a;
+  line-height: 1.6;
+}
+
+.repo-list {
+  display: grid;
+  gap: 0.85rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.repo-card {
+  padding: 1.25rem 1.4rem;
+  border: 1px solid #e0e6ef;
+  border-radius: 0.8rem;
+  background: #fff;
+  box-shadow: 0 2px 8px rgb(23 32 51 / 4%);
+}
+
+.repo-card a {
+  color: #175cd3;
+  font-size: 1.05rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.repo-card a:hover {
+  text-decoration: underline;
+}
+
+.repo-card a:focus-visible {
+  border-radius: 0.15rem;
+  outline: 3px solid #175cd3;
+  outline-offset: 3px;
+}
+
+.repo-owner {
+  color: #53627a;
+  font-weight: 400;
+}
+
+.repo-card p {
+  margin: 0.55rem 0 0;
+  color: #53627a;
+  line-height: 1.5;
+}
+
+@media (max-width: 480px) {
+  .page {
+    padding: 2.5rem 0;
+  }
+}

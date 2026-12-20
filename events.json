@@ -1,0 +1,20 @@
+[
+  {
+    "owner": "microsoft",
+    "name": "vscode",
+    "description": "A code editor for building and debugging applications.",
+    "url": "https://github.com/microsoft/vscode"
+  },
+  {
+    "owner": "facebook",
+    "name": "react",
+    "description": "A library for building user interfaces.",
+    "url": "https://github.com/facebook/react"
+  },
+  {
+    "owner": "torvalds",
+    "name": "linux",
+    "description": "The Linux kernel source tree.",
+    "url": "https://github.com/torvalds/linux"
+  }
+]
