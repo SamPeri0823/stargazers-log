@@ -87,7 +87,7 @@ h2 {
 
 .repo-card a:focus-visible {
   border-radius: 0.15rem;
-  outline: 3px solid #84adff;
+  outline: 3px solid #175cd3;
   outline-offset: 3px;
 }
 
